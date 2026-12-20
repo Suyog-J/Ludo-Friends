@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized 4-quadrant Ludo board jewel + central gold dice pip -->
+    <!-- Top-Left Green -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M30,28 L52,28 L52,52 L28,52 L28,30 C28,28.9 28.9,28 30,28 Z" />
+    <!-- Top-Right Yellow -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M56,28 L78,28 C79.1,28 80,28.9 80,30 L80,52 L56,52 Z" />
+    <!-- Bottom-Left Red -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M28,56 L52,56 L52,80 L30,80 C28.9,80 28,79.1 28,78 Z" />
+    <!-- Bottom-Right Blue -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M56,56 L80,56 L80,78 C80,79.1 79.1,80 78,80 L56,80 Z" />
+
+    <!-- White inner token rings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,34 A6,6 0 1,1 39.99,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,34 A6,6 0 1,1 67.99,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,62 A6,6 0 1,1 39.99,62 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,62 A6,6 0 1,1 67.99,62 Z" />
+
+    <!-- Center white diamond with gold crown core -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,42 L66,54 L54,66 L42,54 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,47 L61,54 L54,61 L47,54 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,51 A3,3 0 1,1 53.99,51 Z" />
+</vector>

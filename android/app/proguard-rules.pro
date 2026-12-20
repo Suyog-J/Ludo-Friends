@@ -1,0 +1,5 @@
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.** { *; }
+-keep class com.ludofriends.online.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
